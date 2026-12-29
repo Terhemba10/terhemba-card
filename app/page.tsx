@@ -1,9 +1,13 @@
-import { CallingCard } from '@/components/calling-card'
+import { FocusAreas } from '@/components/focus-areas'
+import { Hero } from '@/components/hero'
 
 export default function Page() {
   return (
-    <main className="flex min-h-dvh items-center justify-center p-6">
-      <CallingCard />
-    </main>
+    <>
+      <Hero />
+      <main>
+        <FocusAreas />
+      </main>
+    </>
   )
 }
