@@ -34,7 +34,7 @@ export function Hero() {
           Now on GitHub
         </p>
         <p className="animate-rise max-w-xl text-pretty text-lg leading-relaxed text-primary-foreground/85 [animation-delay:200ms] sm:text-xl">
-          AI engineer building and evaluating AI agents
+          AI engineer: I build AI agents, test them and fix their errors
         </p>
         <a
           href={LINKEDIN_URL}
