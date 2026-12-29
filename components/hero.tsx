@@ -30,6 +30,9 @@ export function Hero() {
         <h1 className="animate-rise text-balance text-5xl font-bold leading-[1.05] tracking-tight [animation-delay:100ms] sm:text-7xl lg:text-8xl">
           Terhemba Jonathan Alumo
         </h1>
+        <p className="animate-rise text-base font-medium text-primary-foreground/85 [animation-delay:150ms] sm:text-lg">
+          Now on GitHub
+        </p>
         <p className="animate-rise max-w-xl text-pretty text-lg leading-relaxed text-primary-foreground/85 [animation-delay:200ms] sm:text-xl">
           AI engineer building and evaluating AI agents
         </p>
